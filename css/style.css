@@ -657,6 +657,9 @@ a.totop-link {
 .skills-con h4 {
     width: 65%;
 }
+.skill-list h3 {
+    margin: 30px 0 10px !important;
+}
 .skill-list ul li:before {
     content: "\f00c";
     font-family: 'FontAwesome';
