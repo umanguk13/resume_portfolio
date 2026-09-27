@@ -1,19 +1,6 @@
 $(document).ready(function () {
     "use strict";
     try {
-
-
-        /* ==========================================================================
-         #Carousel Popup For Portfolio Page
-         ========================================================================== */
-        $(".owl-carousel").owlCarousel({
-            navigation: true,
-            slideSpeed: 300,
-            paginationSpeed: 400,
-            singleItem: true,
-            autoPlay: 3000
-        });
-
         /* ==========================================================================
          #Orientation change event
          ========================================================================== */
@@ -21,9 +8,6 @@ $(document).ready(function () {
         $(window).on('orientationchange', function (event) {
             window.location.href = window.location.href;
         });
-
-        //Videos
-        $(".container").fitVids();
 
     } catch (ex) {
     }

@@ -28,10 +28,21 @@
     .blog-list .contact-social a:first-child i {
         margin: 0 6px 0 0;
     }
-    .blog-left .row .blog-list { width: 47%; 
+    .blog-left .row .blog-list { width: 47%;
     }
     .no-page{
         margin:0 0 0 240px;
+    }
+    .introduction .inner.hero-v2 {
+        gap: 32px;
+        padding: 70px 50px;
+    }
+    .hero-v2__title {
+        font-size: 56px;
+    }
+    .hero-v2__media {
+        flex-basis: 280px;
+        max-width: 280px;
     }
 }
 @media screen and (max-width: 1024px) {
@@ -102,6 +113,30 @@
     .comments-text{
         margin-top: 3%;
     }
+    .introduction .inner.hero-v2 {
+        padding: 60px 40px;
+    }
+    .hero-v2__title {
+        font-size: 50px;
+    }
+    .hero-v2__summary {
+        font-size: 17px;
+    }
+    .education-v2__timeline {
+        grid-template-columns: 1fr;
+    }
+    .education-v2__item--featured {
+        grid-column: auto;
+    }
+    .education-v2__intro h2 {
+        font-size: 42px;
+    }
+    .education-v2__program {
+        font-size: 28px;
+    }
+    .contact-v2__grid {
+        grid-template-columns: 1fr;
+    }
 }
 @media screen and (max-width: 960px) {
     .blog-left .row .blog-list {
@@ -126,7 +161,7 @@
     .blog-left {
         width: 68%;
     }
-    .blog-list-details h3 { font-size: 16px; line-height: 22px; 
+    .blog-list-details h3 { font-size: 16px; line-height: 22px;
     }
     .no-page-text {
         margin: 2% 0 0 386px;
@@ -146,19 +181,12 @@
         width: 100%;
         margin-right: 0;
     }
-    .content-right {
-        margin-left:0;
-        width: 100%;
-    }
-    .blog-left .row .blog-list { 
-        margin-right: 0; 
-        width: 47%;
-    }
-    .blog-left .row .blog-list:nth-child(2n) { 
-        float: right;
-    }
+    .experience-v2__timeline::before { left: 18px; }
+    .experience-v2__item { grid-template-columns: 34px minmax(0, 1fr); gap: 14px; }
+    .experience-v2__content h3 { font-size: 30px; }
+    .experience-v2__intro h2 { font-size: 42px; }
 }
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 769px) {
     body {
         overflow-x: auto;
         overflow-y: auto;
@@ -194,21 +222,24 @@
     }
     .content-wrapper {
         height: auto;
-        width: auto;
+        width: 100%;
         margin-left: 0px;
     }
     .content {
         border: none;
-        width: 768px;
+        box-sizing: border-box;
+        width: 100%;
         float: none;
         overflow-y: auto;
     }
 
     .content:last-child {
-        display: none
+        display: none;
+        width: 100%;
     }
     .logo {
-        margin: 0
+        margin: 0;
+        padding: 10px 0 6px;
     }
     .logo span {
         color: #fff;
@@ -220,10 +251,62 @@
         float: left;
         width: 80%;
         text-align: left;
-        padding: 13px 0 13px 15px;
+        padding: 12px 0 10px 15px;
     }
     .logo img {
         display: none
+    }
+    .introduction .inner.hero-v2 {
+        display: flex !important;
+        flex-direction: column-reverse !important;
+        gap: 18px;
+        padding: 30px 20px 44px;
+        align-items: stretch;
+    }
+    .hero-v2__content {
+        max-width: none;
+        width: 100%;
+    }
+    .hero-v2__title {
+        font-size: 40px;
+        line-height: 1.02;
+    }
+    .hero-v2__summary {
+        font-size: 16px;
+        max-width: none;
+    }
+    .portfolio-v2__intro h2 {
+        font-size: 42px;
+    }
+    .portfolio-v2__notice h3 {
+        font-size: 28px;
+    }
+    .portfolio-v2__notice {
+        padding: 22px;
+    }
+    .blog-v2__intro h1 {
+        font-size: 42px;
+    }
+    .blog-v2__empty h2 {
+        font-size: 28px;
+    }
+    .blog-v2__empty {
+        padding: 22px;
+    }
+    .blog-v2 {
+        padding: 50px;
+    }
+    .hero-v2__media {
+        max-width: none;
+        width: 100%;
+        align-self: stretch;
+        justify-self: auto;
+    }
+    .hero-v2__actions {
+        gap: 10px;
+    }
+    .hero-v2__socials {
+        justify-content: flex-start;
     }
     .menu-link {
         display: block;
@@ -242,7 +325,8 @@
         font-family: 'FontAwesome';
     }
     .menu nav a {
-        margin: 0 17px
+        margin: 0 14px;
+        padding: 10px 0;
     }
     .menu nav a:last-child {
         border-bottom: none
@@ -255,11 +339,13 @@
         overflow: visible !important;
         width: 100% !important;
         background-color: #000;
-        height: 400px;
+        height: auto;
+        max-height: calc(100vh - 50px);
     }
     nav.active .jspContainer {
         background-color: #000;
-        height: 380px !important;
+        height: auto !important;
+        max-height: calc(100vh - 50px) !important;
         width: 100% !important;
     }
     .menu {
@@ -303,7 +389,7 @@
     .owl-pagination {
         bottom: 0 !important;
     }
-    .grid-gallery { 
+    .grid-gallery {
         height:auto;
     }
     .introduction .owl-theme .owl-controls {
@@ -355,11 +441,67 @@
     .no-page{
         margin: 40px 0 0 0 ;
     }
-    .slideshow li { 
+    .slideshow li {
         margin-left: -350px;
     }
-    .blog-left .row .blog-list { 
+    .blog-left .row .blog-list {
         min-height: 630px;
+    }
+    .experience-v2__item { grid-template-columns: 28px minmax(0, 1fr); gap: 12px; }
+    .experience-v2__timeline::before { left: 14px; }
+    .experience-v2__content { padding: 18px; }
+    .experience-v2__content h3 { font-size: 24px; }
+    .experience-v2__company { font-size: 16px; }
+    .education-v2__intro h2 { font-size: 34px; line-height: 1.06; }
+    .education-v2__intro p { font-size: 15px; }
+    .education-v2__group h3 { font-size: 22px; }
+    .education-v2__timeline { grid-template-columns: 1fr; gap: 16px; }
+    .education-v2__card { padding: 18px 20px; }
+    .education-v2__card-head { gap: 10px; margin-bottom: 12px; }
+    .education-v2__program { font-size: 22px; }
+    .education-v2__institution { font-size: 16px; }
+    .education-v2__score { font-size: 12px; white-space: normal; }
+    .education-v2__description { font-size: 14px; }
+    .portfolio-v2__intro h2 { font-size: 34px; line-height: 1.06; }
+    .portfolio-v2__intro p { font-size: 15px; }
+    .portfolio-v2__card { padding: 18px; }
+    .portfolio-v2__card h3 { font-size: 26px; }
+    .portfolio-v2__role,
+    .portfolio-v2__summary,
+    .portfolio-v2__disclaimer { font-size: 14px; }
+    .portfolio-v2__blocks { grid-template-columns: 1fr; }
+    .case-study-v2 { padding: 30px; }
+    .case-study-v2__hero { padding: 18px; }
+    .case-study-v2__hero h1 { font-size: 34px; line-height: 1.06; }
+    .case-study-v2__intro { font-size: 15px; }
+    .case-study-v2__grid { grid-template-columns: 1fr; }
+    .case-study-v2__card--wide { grid-column: auto; }
+    .case-study-v2__card { padding: 18px; }
+    .case-study-v2__card h3 { font-size: 24px; }
+    .case-study-v2__card p,
+    .case-study-v2__list li { font-size: 14px; }
+    .blog-v2__intro h1 { font-size: 34px; line-height: 1.06; }
+    .blog-v2__intro p { font-size: 15px; }
+    .blog-v2__empty { padding: 18px; }
+    .blog-v2__empty h2 { font-size: 24px; }
+    .blog-v2__empty p { font-size: 14px; }
+    .blog-v2__topics li { font-size: 11px; }
+    .blog-v2 { padding: 30px; }
+    .contact-v2__intro h2 {
+        font-size: 34px;
+        line-height: 1.06;
+    }
+    .contact-v2__intro p {
+        font-size: 15px;
+    }
+    .contact-v2__card {
+        padding: 18px;
+    }
+    .contact-v2__card h3 {
+        font-size: 24px;
+    }
+    .contact-v2__card p {
+        font-size: 14px;
     }
 
 }
@@ -391,11 +533,43 @@
 }
 
 @media screen and (max-width: 675px) {
+    html, body {
+        overflow-x: hidden;
+    }
     .inner {
         padding: 130px 30px 40px 30px;
     }
     .introduction .inner {
         background: url(../images/black-transparent.png) repeat
+    }
+    .about .inner.about-v2 {
+        display: block;
+        gap: 0;
+    }
+    .about-v2__intro h2 {
+        font-size: 34px;
+        line-height: 1.06;
+    }
+    .about-v2__lead {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+    .about-v2__story,
+    .about-v2__focus,
+    .about-v2__bridge,
+    .about-v2__highlights {
+        padding: 18px;
+        margin-bottom: 18px;
+    }
+    .about-v2__timeline-item {
+        padding-left: 14px;
+    }
+    .about-v2__timeline-label {
+        font-size: 16px;
+    }
+    .about-v2__bridge p,
+    .about-v2__highlights-list li {
+        font-size: 14px;
     }
     .introduction h2 {
         font-size: 35px;
@@ -413,6 +587,78 @@
     .button {
         width: auto;
         float: left;
+    }
+    .experience-v2__intro h2 { font-size: 34px; line-height: 1.06; }
+    .experience-v2__intro p { font-size: 15px; }
+    .experience-v2__arc { gap: 8px; }
+    .experience-v2__arc span { font-size: 11px; }
+    .experience-v2__timeline::before { left: 11px; top: 12px; }
+    .experience-v2__item { grid-template-columns: 24px minmax(0, 1fr); gap: 10px; margin-bottom: 16px; }
+    .experience-v2__marker { height: 12px; margin-top: 18px; width: 12px; }
+    .experience-v2__content { padding: 16px; }
+    .experience-v2__content h3 { font-size: 22px; }
+    .experience-v2__summary,
+    .experience-v2__responsibilities { font-size: 14px; }
+    .experience-v2__tech li { font-size: 11px; }
+    .education-v2__intro h2 { font-size: 34px; line-height: 1.06; }
+    .education-v2__intro p { font-size: 15px; }
+    .education-v2__group h3 { font-size: 20px; }
+    .education-v2__timeline { grid-template-columns: 1fr; gap: 16px; }
+    .education-v2__card { padding: 18px 20px; }
+    .education-v2__card-head { gap: 10px; margin-bottom: 12px; }
+    .education-v2__program { font-size: 22px; }
+    .education-v2__institution { font-size: 15px; }
+    .education-v2__score { font-size: 12px; white-space: normal; }
+    .education-v2__description { font-size: 14px; }
+    .portfolio-v2__intro h2 { font-size: 34px; line-height: 1.06; }
+    .portfolio-v2__intro p { font-size: 15px; }
+    .portfolio-v2__notice { padding: 18px; }
+    .portfolio-v2__notice h3 { font-size: 24px; }
+    .portfolio-v2__notice p,
+    .portfolio-v2__notes li { font-size: 14px; }
+    .blog-v2__intro h1 { font-size: 34px; line-height: 1.06; }
+    .blog-v2__intro p { font-size: 15px; }
+    .blog-v2__empty { padding: 18px; }
+    .blog-v2__empty h2 { font-size: 24px; }
+    .blog-v2__empty p { font-size: 14px; }
+    .blog-v2__topics li { font-size: 11px; }
+    .blog-v2 { padding: 30px; }
+    #grid-gallery .grid {
+        width: 100% !important;
+        margin: 0;
+        left: 0;
+    }
+    #grid-gallery .grid li {
+        position: relative !important;
+        left: 0 !important;
+        top: 0 !important;
+        float: none;
+        width: 100% !important;
+    }
+    #grid-gallery .slideshow ul {
+        width: 100% !important;
+        margin: 0;
+        left: 0;
+        transform: none !important;
+    }
+    #grid-gallery .slideshow li {
+        margin-left: 0;
+        left: 0;
+        width: 100%;
+        transform: none !important;
+    }
+    .introduction-end-con {
+        float: none;
+        margin-top: 30px;
+        width: 100%;
+    }
+    .introduction-end-con h3,
+    .introduction-end-con .rotate {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+    .introduction-end-con .rotate {
+        word-break: break-word;
     }
     .about {
         background: none
@@ -446,6 +692,26 @@
     .skills-con h4 {
         width: 100%;
         margin: 0
+    }
+    .skills-v2__intro h2 {
+        font-size: 34px;
+        line-height: 1.06;
+    }
+    .skills-v2__intro p {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+    .skills-v2__grid {
+        grid-template-columns: 1fr;
+    }
+    .skills-v2__group {
+        padding: 18px;
+    }
+    .skills-v2__group h3 {
+        font-size: 18px;
+    }
+    .skills-v2__list li {
+        font-size: 12px;
     }
     .chart-text p {
         margin: 0
@@ -539,6 +805,12 @@
     .blog-right {
         width: 100%;
     }
+    .skills-v2__grid {
+        grid-template-columns: 1fr;
+    }
+    .skills-v2__group--primary {
+        grid-column: auto;
+    }
     .pagerblock li a {
         font-size: 14px;
         height: 20px;
@@ -619,6 +891,15 @@
     }
     .no-page-text {
         margin: 10%;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .skills-v2__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .skills-v2__group--primary {
+        grid-column: 1 / -1;
     }
 }
 @media screen and (max-width: 360px) {

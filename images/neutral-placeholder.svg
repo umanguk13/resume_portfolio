@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title>Neutral placeholder image</title>
+  <desc>Local placeholder graphic used while final project imagery is being prepared.</desc>
+  <rect width="1600" height="1000" fill="#3b3b3b"/>
+  <rect x="40" y="40" width="1520" height="920" rx="32" ry="32" fill="none" stroke="#5c5c5c" stroke-width="6" stroke-dasharray="24 20"/>
+  <g fill="#9a9a9a" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="800" y="485" font-size="54" font-weight="700">Placeholder image</text>
+    <text x="800" y="545" font-size="24">Replace with verified project imagery</text>
+  </g>
+</svg>

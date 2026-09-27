@@ -8,7 +8,7 @@
 ----------------------------------
 
 	Table of Contents
-	
+
 	#Page Scroll
 
 */
@@ -16,7 +16,7 @@
 /* ==========================================================================
    #Page Scroll
    ========================================================================== */
-   
+
 .jspContainer {
 	overflow: hidden;
 	position: relative;
@@ -94,7 +94,8 @@
 	height: 100%;
 }
 .jspVerticalBar .jspArrow:focus {
-	outline: none;
+	outline: 2px solid #ee6817;
+	outline-offset: 2px;
 }
 .jspCorner {
 	background: #eeeef4;
