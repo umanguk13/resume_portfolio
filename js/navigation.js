@@ -74,17 +74,18 @@ if (document.getElementById('chapterintroduction')) {
   updateSection();
 }
 
-const copyEmail = document.querySelector('#copy-email');
-if (copyEmail) {
-  copyEmail.hidden = false;
-  const status = document.querySelector('#copy-status');
-  copyEmail.addEventListener('click', async () => {
+for (const button of document.querySelectorAll('#chaptercontact button[aria-controls]')) {
+  const status = document.getElementById(button.getAttribute('aria-controls'));
+  const link = button.parentElement.querySelector('a');
+  const value = link.getAttribute('href').split(':')[1];
+  button.hidden = false;
+  button.addEventListener('click', async () => {
     status.textContent = '';
     try {
-      await navigator.clipboard.writeText(document.querySelector('#email').textContent);
-      status.textContent = 'Email copied.';
+      await navigator.clipboard.writeText(value);
+      status.textContent = link.protocol === 'mailto:' ? 'Email copied.' : 'Number copied.';
     } catch {
-      status.textContent = 'Could not copy. Select the email above and copy it manually.';
+      status.textContent = 'Select and copy manually.';
     }
   });
 }

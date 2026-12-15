@@ -431,25 +431,61 @@
 
     <section class="content" id="chaptercontact">
       <div class="inner">
-        <header><h2><svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2zM3 7l9 6 9-6"/></svg>Contact Me</h2></header>
+        <header>
+          <h2><svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11a9 8 0 0 1-9 8q-2 0-4-.8L3 20l1.6-4.6A9 8 0 1 1 21 11ZM8 10h8M8 13.5h5"/></svg>Let's Connect</h2>
+          <p>For professional opportunities, collaborations and technical discussions.</p>
+        </header>
         <div class="records">
           <article class="record">
-            <h3><svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2zM3 7l9 6 9-6"/></svg>Email</h3>
-            <a id="email" href="mailto:umangkothari13@gmail.com">umangkothari13@gmail.com</a>
-            <button type="button" id="copy-email" hidden>Copy Email</button>
-            <p role="status" id="copy-status"></p>
+            <div class="contact-heading">
+              <svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2zM3 7l9 6 9-6"/></svg>
+              <div>
+                <h3>Email</h3>
+                <span id="email">umangkothari13@gmail.com</span>
+              </div>
+            </div>
+            <p role="status" aria-live="polite" id="copy-status"></p>
+            <div class="contact-actions">
+              <a class="button primary" href="mailto:umangkothari13@gmail.com">Send Email</a>
+              <button type="button" id="copy-email" aria-label="Copy email address" aria-controls="copy-status" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 9h9q2 0 2 2v8q0 2-2 2h-9q-2 0-2-2v-8q0-2 2-2ZM5 15q-2 0-2-2V5q0-2 2-2h9q2 0 2 2v1"/></svg></button>
+            </div>
           </article>
           <article class="record">
-            <h3><svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 2C10 21 3 14 2 6q0-3 2-3z"/></svg>Mobile</h3>
-            <a href="tel:+918866677524">+91 88666 77524</a>
+            <div class="contact-heading">
+              <svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 2C10 21 3 14 2 6q0-3 2-3z"/></svg>
+              <div>
+                <h3>Mobile</h3>
+                <span id="phone">+91 88666 77524</span>
+              </div>
+            </div>
+            <p role="status" aria-live="polite" id="phone-status"></p>
+            <div class="contact-actions">
+              <a class="button" href="tel:+918866677524">Call Me</a>
+              <button type="button" id="copy-phone" aria-label="Copy phone number" aria-controls="phone-status" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 9h9q2 0 2 2v8q0 2-2 2h-9q-2 0-2-2v-8q0-2 2-2ZM5 15q-2 0-2-2V5q0-2 2-2h9q2 0 2 2v1"/></svg></button>
+            </div>
+          </article>
+          <!-- LinkedIn and GitHub glyphs from Font Awesome by Dave Gandy (SIL OFL 1.1), scaled from the local SVG font. -->
+          <article class="record">
+            <div class="contact-heading">
+              <svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path transform="translate(0 22) scale(.015625 -.015625)" d="M0 160v960q0 119 84.5 203.5t203.5 84.5h960q119 0 203.5 -84.5t84.5 -203.5v-960q0 -119 -84.5 -203.5t-203.5 -84.5h-960q-119 0 -203.5 84.5t-84.5 203.5zM223 1030q0 -51 35.5 -85.5t92.5 -34.5h1q59 0 95 34.5t36 85.5q-1 52 -36 86t-93 34t-94.5 -34t-36.5 -86z M237 122h231v694h-231v-694zM595 122h231v388q0 38 7 56q15 35 45 59.5t74 24.5q116 0 116 -157v-371h231v398q0 154 -73 233t-193 79q-136 0 -209 -117h2v101h-231q3 -66 0 -694z"/></svg>
+              <div>
+                <h3>LinkedIn</h3>
+              </div>
+            </div>
+            <div class="contact-actions">
+              <a class="button" href="https://linkedin.com/in/umangkothari13/">Connect on LinkedIn</a>
+            </div>
           </article>
           <article class="record">
-            <h3><svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5a3 3 0 1 0 6 0 3 3 0 1 0-6 0M2 18a3 3 0 1 0 6 0 3 3 0 1 0-6 0M16 18a3 3 0 1 0 6 0 3 3 0 1 0-6 0M10 8l-4 7M14 8l4 7M8 18h8"/></svg>LinkedIn</h3>
-            <a href="https://linkedin.com/in/umangkothari13/">umangkothari13</a>
-          </article>
-          <article class="record">
-            <h3><svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></svg>GitHub</h3>
-            <a href="https://github.com/umanguk13">umanguk13</a>
+            <div class="contact-heading">
+              <svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path transform="translate(0 22) scale(.015625 -.015625)" d="M0 640q0 209 103 385.5t279.5 279.5t385.5 103t385.5 -103t279.5 -279.5t103 -385.5q0 -251 -146.5 -451.5t-378.5 -277.5q-27 -5 -39.5 7t-12.5 30v211q0 97 -52 142q57 6 102.5 18t94 39t81 66.5t53 105t20.5 150.5q0 121 -79 206q37 91 -8 204q-28 9 -81 -11t-92 -44 l-38 -24q-93 26 -192 26t-192 -26q-16 11 -42.5 27t-83.5 38.5t-86 13.5q-44 -113 -7 -204q-79 -85 -79 -206q0 -85 20.5 -150t52.5 -105t80.5 -67t94 -39t102.5 -18q-40 -36 -49 -103q-21 -10 -45 -15t-57 -5t-65.5 21.5t-55.5 62.5q-19 32 -48.5 52t-49.5 24l-20 3 q-21 0 -29 -4.5t-5 -11.5t9 -14t13 -12l7 -5q22 -10 43.5 -38t31.5 -51l10 -23q13 -38 44 -61.5t67 -30t69.5 -7t55.5 3.5l23 4q0 -38 0.5 -89t0.5 -54q0 -18 -13 -30t-40 -7q-232 77 -378.5 277.5t-146.5 451.5z"/></svg>
+              <div>
+                <h3>GitHub</h3>
+              </div>
+            </div>
+            <div class="contact-actions">
+              <a class="button" href="https://github.com/umanguk13">View GitHub</a>
+            </div>
           </article>
         </div>
       </div>

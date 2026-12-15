@@ -223,7 +223,7 @@ h2:has(.symbol), #chaptercontact h3, .portfolio-v2__badge {
 .inner > header:has(.symbol)::before { display: none }
 h2 .symbol { width: .92em; height: .92em; margin-right: .42em }
 .earlier-projects { margin-top: var(--gap); grid-auto-rows: 1fr }
-.record > .symbol, #chaptercontact .symbol {
+.record > .symbol, .contact-heading .symbol {
   width: 46px;
   height: 46px;
   padding: 10px;
@@ -253,16 +253,33 @@ h2 .symbol { width: .92em; height: .92em; margin-right: .42em }
   border-radius: var(--radius);
   color: #ffd586;
 }
-#chaptercontact .records { grid-template-columns: repeat(2, minmax(0, 1fr)) }
-#chaptercontact .record { padding: 1.25rem }
-#chaptercontact .record:focus-within { border-color: var(--accent) }
-#chaptercontact h3 { margin-bottom: .75rem }
-#copy-status:empty { margin: 0 }
-@media (min-width: 82rem) {
-  #chaptercontact .records { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem }
-  #email { font-size: .93rem }
+#chaptercontact .inner { max-width: 58rem }
+#chaptercontact header { text-align: center }
+#chaptercontact h2 { justify-content: center }
+#chaptercontact header p { margin-inline: auto }
+#chaptercontact .records { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem }
+#chaptercontact .record { display: flex; flex-direction: column; padding: 1.375rem }
+#chaptercontact .record:first-child {
+  background: linear-gradient(120deg, #14313c, var(--surface) 85%);
+  border-color: #357772;
 }
+#chaptercontact .record:focus-within { border-color: var(--accent) }
+.contact-heading { display: flex; align-items: center }
+.contact-heading .symbol { margin-right: .875rem }
+.contact-heading span { display: block; margin-top: .25rem; line-height: 1.4; user-select: all }
+#chaptercontact article:nth-child(3) .symbol { color: #87c6ff; background: #193453 }
+#chaptercontact article:last-child .symbol { color: var(--text); background: #26354a }
+#chaptercontact [role="status"] { margin: 0; min-height: 1.5rem; color: var(--accent); font-size: .875rem; line-height: 1.5rem }
+.contact-actions { display: flex; gap: .75rem; margin-top: auto; padding-top: 1.5rem }
+[role="status"] + .contact-actions { padding-top: 0 }
+.contact-actions .button { flex: 1; padding-inline: .5rem }
+.contact-actions button { flex: 0 0 46px; padding: 0 }
+.contact-actions > :not(.primary) { background: transparent }
 @media (max-width: 43rem) {
+  #chaptercontact .record { padding: 1rem }
+  #chaptercontact .records { gap: 1rem }
+  .contact-heading .symbol { margin-right: .625rem }
+  .contact-heading span { font-size: .9375rem }
   #chaptercontact .records, .earlier-projects { grid-template-columns: 1fr }
   .earlier-projects { grid-auto-rows: auto }
   #chapterawards .record { padding-left: 1.25rem }
@@ -296,7 +313,6 @@ h2 .symbol { width: .92em; height: .92em; margin-right: .42em }
   text-underline-offset: .25em;
 }
 .record > a:hover { color: var(--text) }
-#copy-email { margin-top: .75rem }
 #chaptercontact { min-height: calc(100svh - var(--bar) - 7rem) }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto }
