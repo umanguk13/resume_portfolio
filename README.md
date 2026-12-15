@@ -1,6 +1,6 @@
 # Umang Kothari | Senior Data Scientist & AI/ML Engineer
 
-[Visit the portfolio](https://umanguk13.github.io/resume_portfolio/)
+[Visit the portfolio](https://umanguk13.github.io/)
 
 My portfolio covers my work in software engineering and applied machine learning, from building full-stack applications to detecting anomalies in industrial sensor data.
 
