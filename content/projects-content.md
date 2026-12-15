@@ -165,7 +165,7 @@ CarbonEdge
 
 ### Short Description
 
-Built and evolved CarbonEdge from the ground up as a Baker Hughes product for CCUS operations, then extended it with production anomaly-detection models on sensor/time-series data.
+I contributed to the CarbonEdge team’s full-stack application for CCUS operations and developed models for anomaly detection in sensor time series.
 
 ### Category
 
@@ -176,7 +176,7 @@ Built and evolved CarbonEdge from the ground up as a Baker Hughes product for CC
 
 ### Role
 
-Senior Full Stack Developer → Senior Data Scientist
+Senior Software Engineer → Senior Data Scientist
 
 ### Status
 
@@ -195,7 +195,7 @@ CarbonEdge is an end-to-end digital solution for CCUS operations that works with
 
 ### Approach
 
-Built and evolved the product from the ground up across full-stack engineering, then added anomaly-detection machine-learning models for sensor/time-series data.
+I worked on full-stack development and anomaly detection for sensor time series.
 
 ### Technologies
 
@@ -210,9 +210,11 @@ Built and evolved the product from the ground up across full-stack engineering, 
 ### AI/ML
 
 - problem type: anomaly detection
-- model or technique: unsupervised learning, autoencoder, Leak Model
+- model or technique: unsupervised learning, autoencoder
 - framework or library: Not publicly documented.
 - data approach: sensor/time-series data
+- preprocessing/analysis: EDA
+- deployment: Yes
 
 ### Engineering
 
@@ -230,7 +232,7 @@ Built and evolved the product from the ground up across full-stack engineering, 
 
 ### Outcome
 
-Machine-learning models are deployed in production for anomaly-detection workflows.
+Machine-learning models are deployed for anomaly-detection workflows. The business purpose is anomaly detection; no quantified impact is provided.
 
 ### Links
 
@@ -244,267 +246,47 @@ public
 
 true
 
-## Historical Projects
-
-These are user-provided historical project names and descriptions presented as legacy experience rather than verified public case studies.
+## Earlier Professional Projects
 
 ### Allied Packaging
 
-### Project ID
+Lead Developer & Team Lead
 
-allied-packaging
-
-### Title
-
-Allied Packaging
-
-### Short Description
-
-Allied Packaging delivers end-to-end packaging, labeling, and automation solutions for industrial and consumer products.
-
-Its offering includes sustainable stretch wrap, custom packaging materials, equipment integration, and design support.
-
-The site also highlights load containment, efficiency, and reduced material use.
-
-### Category
-
-- Software Engineering
-- Full Stack Development
-- IoT
-
-### Technologies
-
-- Node.js
-- Angular
-- MS SQL
-
-### Visibility
-
-historical
-
-### Featured
-
-false
+Industrial packaging, labeling and automation solutions.
 
 ### Evey
 
-### Project ID
+Lead Developer & Team Lead
 
-evey
+Staff activity and time tracking for residential care facilities.
 
-### Title
+### TrustTags
 
-Evey
+Lead Developer & Team Lead
 
-### Short Description
-
-Evey by Koble Technologies is a mobile-based staff activity and time-tracking system designed primarily for residential care facilities.
-
-It uses small wireless beacons to help track staff movement and activity on a mobile device.
-
-The product focuses on care operations visibility and scheduling support.
-
-### Category
-
-- Software Engineering
-- Full Stack Development
-- Healthcare
-
-### Technologies
-
-- Node.js
-- Angular
-- MongoDB
-
-### Visibility
-
-historical
-
-### Featured
-
-false
-
-### Trust Tags
-
-### Project ID
-
-trusttags
-
-### Title
-
-Trust Tags
-
-### Short Description
-
-TrustTags is an enterprise traceability and serialization platform built around intelligent QR-based product identity.
-
-It supports compliance, supply-chain visibility, and anti-counterfeit workflows across regulated industries.
-
-The platform is positioned around secure tracking and consumer trust.
-
-### Category
-
-- Software Engineering
-- Full Stack Development
-- Supply Chain
-
-### Technologies
-
-- Node.js
-- Angular
-- PostgreSQL
-
-### Visibility
-
-historical
-
-### Featured
-
-false
+QR-based product traceability and serialization.
 
 ### Savvy Dating App
 
-### Project ID
+Lead Developer & Team Lead
 
-savvy-dating-app
-
-### Title
-
-Savvy Dating App
-
-### Short Description
-
-Dating application where users play a matching game and can chat and date after matching.
-
-### Category
-
-- Software Engineering
-- Full Stack Development
-
-### Technologies
-
-- Node.js
-- Angular
-- MySQL
-- socket.io
-- Real-time game
-
-### Visibility
-
-historical
-
-### Featured
-
-false
+A matching game with chat for matched users.
 
 ### Avior
 
-### Project ID
+Lead Developer & Team Lead
 
-avior
+A progressive web app for physiotherapists and patients to manage routines.
 
-### Title
+## Hackathon Projects
 
-Avior
+### PantryLoop
 
-### Short Description
+An AI-powered food rescue concept connecting surplus food donors with NGOs and delivery partners.
 
-Physiotherapist and patient routine management application built as a PWA for cross-platform use.
+### Liforyn AI
 
-### Category
-
-- Software Engineering
-- Full Stack Development
-- PWA
-
-### Technologies
-
-- Node.js
-- Angular
-- MySQL
-- PWA
-
-### Visibility
-
-historical
-
-### Featured
-
-false
-
-### Adz area
-
-### Project ID
-
-adz-area
-
-### Title
-
-Adz area
-
-### Short Description
-
-Classified website for selling products across categories, with user listing, browsing, and selling flows.
-
-### Category
-
-- Software Engineering
-- PHP
-- MySQL
-
-### Duration
-
-3 months
-
-### Technologies
-
-- PHP
-- MySQL
-
-### Visibility
-
-historical
-
-### Featured
-
-false
-
-### Claim & Luggage Management
-
-### Project ID
-
-claim-luggage-management
-
-### Title
-
-Claim & Luggage Management
-
-### Short Description
-
-Claim workflow for forgotten luggage. If the user did not claim it within the allowed duration, the luggage was sent for auction and collected from the venue.
-
-### Category
-
-- Software Engineering
-- PHP
-- MySQL
-
-### Duration
-
-3 months
-
-### Technologies
-
-- PHP
-- MySQL
-
-### Visibility
-
-historical
-
-### Featured
-
-false
+A personal management prototype for organizing documents, warranties, claims and everyday obligations.
 
 ## Template Example
 

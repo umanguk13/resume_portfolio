@@ -44,6 +44,9 @@
         flex-basis: 280px;
         max-width: 280px;
     }
+    .introduction-end-con {
+        width: 100%;
+    }
 }
 @media screen and (max-width: 1024px) {
     .jspVerticalBar {
@@ -88,7 +91,7 @@
         bottom: 20% !important;
     }
     .introduction-end-con {
-        width: 46%;
+        width: 100%;
         margin-top: 50%;
     }
     .introduction-end-con h3 {

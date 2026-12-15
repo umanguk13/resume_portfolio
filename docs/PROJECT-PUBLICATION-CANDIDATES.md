@@ -22,7 +22,7 @@ CarbonEdge is the first verified project that directly shows the user's progress
 
 - CarbonEdge name is user-approved for public mention.
 - Baker Hughes association is user-provided.
-- Senior Full Stack Developer → Senior Data Scientist progression is user-provided.
+- Senior Software Eng → Senior Data Scientist progression is user-provided.
 - Angular, Node.js, TypeScript, Python, PostgreSQL, Docker, and CI/CD are user-confirmed technologies.
 - Sensor/time-series data, unsupervised learning, autoencoder, Leak Model, anomaly detection, and production deployment are user-confirmed public-safe details.
 

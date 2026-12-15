@@ -34,7 +34,7 @@ CarbonEdge is an end-to-end digital solution for CCUS operations that works with
 
 ### User's Role
 
-Senior Full Stack Developer → Senior Data Scientist
+Senior Software Eng → Senior Data Scientist
 
 ### Technologies
 

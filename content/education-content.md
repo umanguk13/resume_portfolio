@@ -1,53 +1,37 @@
-# Education
+﻿# Education
 
-## Master of Data Science
+## Academic Qualifications
 
-Institution: Deakin University
+### Master of Data Science
 
-Date: May 2025 – May 2026
+Deakin University
 
-Summary: 12+12 month global program with advanced data science, AI, machine learning, Python, SQL, visualization, model deployment, and career support.
+Completed May 2026
 
-## PG Program in AI & Machine Learning
+### Master of Computer Applications
 
-Institution: Great Learning / Texas McCombs
+Gujarat Technological University
 
-Date: May 2024 – April 2025
+Completed 2016
 
-Summary: 12-month online program focused on hands-on ML, GenAI, Agentic AI, deep learning, NLP, computer vision, and MLOps/LLMOps with dual certificates.
+### Bachelor of Computer Applications
 
-## Master of Computer Applications
+Saurashtra University
 
-Board / University: Gujarat Technological University
+Completed 2014
 
-Institution: GLS Institute of Computer Technology, Ahmedabad
+## Professional Certifications
 
-Date: May 2016
+### Post Graduate Program in Artificial Intelligence and Machine Learning
 
-Score: 7.23
+McCombs School of Business, The University of Texas at Austin
 
-## Bachelor of Computer Applications
+Issued June 2025
 
-Board / University: Saurashtra University
+# Awards
 
-Institution: Smt. C.Z.M Gosrani BCA College, Jamnagar
+## PHP Technology Star
 
-Date: April 2014
+OneClick IT Consultancy
 
-Score: 63%
-
-## Higher Secondary Certificate
-
-Board: G.H.S.E.B
-
-Institution: Shastri K T Higher Secondary School
-
-Date: March 2011
-
-Score: 70.7%
-
-## Notes
-
-- These entries reflect the historical resume evidence supplied for the education section.
-- The public portfolio now presents the full education history in a compact card layout.
-- Do not add completion claims, awards, or other education details that are not explicitly supported by the source.
+October 2018

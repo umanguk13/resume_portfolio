@@ -17,9 +17,9 @@ Senior Data Scientist
 February 2026 – Present
 
 Earlier Baker Hughes role:
-Senior Software Engineer / Senior Full Stack Developer
+Senior Software Eng
 
-Approximately first 3 years of Baker Hughes involvement; exact dates require verification.
+March 2023 – February 2026; the entire earlier Baker Hughes period was associated with CarbonEdge.
 
 Responsibilities:
 
@@ -81,10 +81,10 @@ Operational/business context: CCUS operations
 ### Earlier Baker Hughes Role
 
 Title:
-Senior Software Engineer / Senior Full Stack Developer
+Senior Software Eng
 
 Dates:
-Approximately the first 3 years of Baker Hughes involvement; exact dates require verification.
+March 2023 – February 2026
 
 Responsibilities:
 - Frontend
@@ -186,7 +186,7 @@ Approximate scale if safe to disclose: [USER TO VERIFY]
 
 Data sources at a high level: sensor data from CarbonEdge operations
 
-Preprocessing: [USER TO VERIFY]
+Preprocessing/analysis: EDA
 
 ### Evaluation
 
@@ -199,13 +199,13 @@ Document:
 
 Do not invent accuracy/F1/AUC/etc.
 
-Evaluation methodology: [USER TO VERIFY]
+Evaluation methodology: USER TO VERIFY / NOT PROVIDED
 
-Metrics: [USER TO VERIFY]
+Metrics: USER TO VERIFY / NOT PROVIDED
 
-Validation approach: [USER TO VERIFY]
+Validation approach: USER TO VERIFY / NOT PROVIDED
 
-Comparison methods: [USER TO VERIFY]
+Comparison methods: USER TO VERIFY / NOT PROVIDED
 
 ---
 
@@ -232,10 +232,10 @@ API:
 APIs
 
 Deployment:
-Production models for anomaly detection
+Yes; production models for anomaly detection
 
 Monitoring:
-[USER TO VERIFY]
+Detection Alert
 
 Cloud:
 [USER TO VERIFY]
@@ -393,7 +393,7 @@ Short description:
 Built and evolved CarbonEdge from the ground up as a Baker Hughes product for CCUS operations, then extended it with production anomaly-detection models on sensor/time-series data.
 
 Role:
-Senior Full Stack Developer → Senior Data Scientist
+Senior Software Eng → Senior Data Scientist
 
 Focus:
 AI / ML / Data Science
