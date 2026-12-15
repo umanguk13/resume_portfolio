@@ -1,158 +1,62 @@
-# Current Experience
+# Experience
 
-## Baker Hughes — Senior Data Scientist
+## Senior Data Scientist
 
-Date:
+Baker Hughes
 
 February 2026 – Present
 
-Focus:
+I develop anomaly detection models for industrial sensor data.
 
-AI / ML / Data Science
+- Analyze sensor time series in Python to identify patterns in normal operation.
+- Experiment with unsupervised learning, autoencoders and convolutional neural networks.
+- Work with the team to integrate models into production applications and connect detections to alerts.
 
-Responsibilities:
+## Senior Software Engineer
 
-- Python-based data science and model development.
-- Machine learning and deep learning work.
-- Unsupervised learning approaches.
-- Autoencoder-based modeling.
-- Leak Model development and anomaly-detection work.
-- Sensor/time-series data work.
-- Production machine-learning deployment.
-
-## Baker Hughes — Senior Full Stack Developer / Senior Software Engineer
-
-Date:
+Baker Hughes
 
 March 2023 – February 2026
 
-Focus:
+I worked on CarbonEdge from the start of product development as part of the engineering team.
 
-CarbonEdge product development
+- Built user interfaces in Angular and TypeScript.
+- Developed Node.js services and REST APIs backed by PostgreSQL.
+- Helped deliver releases using Docker and CI/CD pipelines.
 
-Responsibilities:
+[Read the CarbonEdge case study](../carbonedge-case-study.html)
 
-- Frontend development
-- Backend development
-- APIs
-- Database
-- Full-stack development
-- Architecture
-- Product development from the ground up
+## Senior Technical Analyst
 
-Technology tags:
-
-- Angular
-- Node.js
-- TypeScript
-- Python
-- Socket
-- PostgreSQL
-- Docker
-- CI/CD
-
-## Priya Softweb Solutions Pvt Ltd — Sr Technical Analyst
-
-Date:
+Priya Softweb Solutions Pvt Ltd
 
 June 2021 – February 2023
 
-Focus:
+I focused on technical analysis after several years in full-stack development and project management.
 
-Technical analysis and product delivery support
+## Project Manager / Senior Full Stack Developer
 
-Responsibilities:
+OneClick IT Consultancy
 
-- Application support and technical analysis
-- Product delivery support
-- Coordination across development and delivery work
+June 2020 – April 2021
 
-Technology tags:
+I returned to OneClick to manage technical delivery while continuing to develop applications.
 
-- Angular
-- Node.js
-- TypeScript
-- Python
-- PostgreSQL
-- Docker
-- CI/CD
+- Managed a team of 10–12 people responsible for software delivery.
+- Contributed to both frontend and backend development.
 
-## OneClick It Consultancy — Project Manager (Sr Full Stack Developer)
+## Project Manager / Senior Full Stack Developer
 
-Date:
-
-July 2020 – June 2021
-
-Responsibilities:
-
-- Project management
-- Senior full-stack development
-- Frontend and backend delivery
-- Application implementation support
-
-Technology tags:
-
-- Angular
-- Node.js
-- TypeScript
-- Python
-- PostgreSQL
-- Docker
-- CI/CD
-
-## Vivideas Solutions Private Limited — Project Manager (Sr Full Stack Developer)
-
-Date:
+Vivideas Solutions Pvt Ltd
 
 February 2019 – June 2020
 
-Notes:
+I combined project management with hands-on development across the application stack.
 
-- Product-based co-partner company of OneClick It Consultancy.
+## Full Stack Developer
 
-Responsibilities:
-
-- Project management
-- Senior full-stack development
-- Product delivery support
-- Coordination across implementation and release work
-
-Technology tags:
-
-- Angular
-- Node.js
-- TypeScript
-- Python
-- PostgreSQL
-- Docker
-- CI/CD
-
-## OneClick It Consultancy — Full Stack Developer
-
-Date:
+OneClick IT Consultancy
 
 June 2016 – January 2019
 
-Responsibilities:
-
-- Full-stack development
-- Frontend development
-- Backend development
-- API integration
-- Application support
-
-Technology tags:
-
-- Angular
-- Node.js
-- TypeScript
-- Python
-- PostgreSQL
-- Docker
-- CI/CD
-
-## Historical Notes
-
-- The sequence above is ordered from most recent to oldest.
-- Baker Hughes follows the historical roles and begins after February 2023.
-- Do not infer additional organizations, dates, or titles beyond the user-provided record.
+I started my software engineering career building both the frontend and backend of web applications.

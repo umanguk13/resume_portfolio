@@ -4,24 +4,36 @@
 Umang Kothari
 
 ## Professional Title
-Senior Data Scientist | AI/ML Engineer
+Senior Data Scientist & AI/ML Engineer
 
-## Short Positioning Statement
+## About me
 
-Senior Data Scientist with a software engineering background in Python, machine learning, deep learning, and production-minded application work. Focused on bridging CarbonEdge product engineering with model development and delivery workflows.
+I’m a Senior Data Scientist at Baker Hughes. I use Python to study industrial sensor readings over time and build models that flag unusual patterns.
 
-## Professional Summary
+I came to machine learning through 10+ years in software engineering. I started out building web applications, then led development teams and helped bring enterprise software into production.
 
-Umang Kothari is positioned as a Senior Data Scientist with AI/ML responsibilities and a strong software engineering background. The current portfolio direction should emphasize Python-based data science, machine learning, deep learning, unsupervised learning, autoencoders, CNN, computer vision, and model development.
+That experience shapes how I approach a model. I consider how it will fit into the application and how its predictions will reach the people using it.
 
-His earlier work in full-stack and application engineering on CarbonEdge provides the foundation for a production-aware profile that can span Node.js, Angular, TypeScript, REST APIs, PostgreSQL, Docker, CI/CD, Helm, ArgoCD, and cloud-enabled delivery work. The summary should focus on technical problem solving, model development, and the ability to move work between experimentation and implementation without overstating unsupported achievements.
+## Career progression
+
+### Full-stack development
+
+I built interfaces and the services behind them, connecting applications to APIs and databases.
+
+### Technical leadership
+
+I combined hands-on development with managing projects and coordinating delivery.
+
+### Applied machine learning
+
+I now work on anomaly detection, from experimenting with neural networks to integrating models into production.
 
 ## Social Links
 
-LinkedIn: https://www.linkedin.com/in/umangkothari13/
+LinkedIn: https://linkedin.com/in/umangkothari13/
 
 GitHub: https://github.com/umanguk13
 
-## Resume Link
+## Resume publication
 
-Status: needs to be synced with the latest verified resume source before publishing.
+Keep the download link absent until a public version is approved.
