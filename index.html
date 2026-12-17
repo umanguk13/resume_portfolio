@@ -46,27 +46,27 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/portfolio.css">
-  <script defer src="js/navigation.js"></script>
+  <script defer blocking="render" src="js/navigation.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
   <header class="site">
     <div class="wrap bar">
-      <a class="brand" href="#chapterintroduction">
+      <a class="brand" href="/#chapterintroduction">
         <svg width="35" height="32" viewBox="0 0 35 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
           <path d="M3 14v5M10 8v16M17 3v26M24 10v12M31 14v4"/>
         </svg>Umang Kothari
       </a>
       <button type="button" aria-controls="menu1" aria-expanded="false" hidden>Menu</button>
       <nav id="menu1" aria-label="Primary">
-        <a href="#chapterintroduction">Home</a>
-        <a href="#chapterabout">About</a>
-        <a href="#chapterskills">Skills</a>
-        <a href="#chapterexperience">Experience</a>
-        <a href="#chapterportfolio">Projects</a>
-        <a href="#chaptereducation">Education</a>
-        <a href="#chapterawards">Awards</a>
-        <a href="#chaptercontact">Contact</a>
+        <a href="/#chapterintroduction">Home</a>
+        <a href="/#chapterabout">About</a>
+        <a href="/#chapterskills">Skills</a>
+        <a href="/#chapterexperience">Experience</a>
+        <a href="/#chapterportfolio">Projects</a>
+        <a href="/#chaptereducation">Education</a>
+        <a href="/#chapterawards">Awards</a>
+        <a href="/#chaptercontact">Contact</a>
       </nav>
     </div>
   </header>
@@ -77,19 +77,22 @@
         <p class="name">Umang Kothari</p>
         <h1>Senior Data Scientist <span>&amp; AI/ML Engineer</span></h1>
         <p class="role">Senior Data Scientist at Baker Hughes</p>
-        <p>10+ years in software engineering, technical leadership and production systems.</p>
-        <p>I develop practical machine learning solutions by combining applied AI/ML, full-stack product engineering and production deployment experience.</p>
+        <p>I build Python models to detect anomalies in industrial sensor time series.</p>
+        <p>I bring 10+ years in software engineering, including full-stack delivery and team leadership.</p>
         <div class="actions">
-          <a class="button primary" href="#chapterportfolio">View Projects <span aria-hidden="true">↗</span></a>
+          <a class="button primary" href="/#chapterportfolio">
+            View Projects
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a>
           <a class="button" href="assets/resume/Umang_Kothari_Resume.pdf" download="Umang_Kothari_Resume.pdf">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
             Download Resume (PDF)
           </a>
-          <a class="button" href="#chaptercontact">Contact Me</a>
+          <a class="button" href="/#chaptercontact">Contact Me</a>
         </div>
       </div>
       <div class="portrait">
-        <img src="images/Professnial.png" width="1145" height="1374" alt="Umang Kothari" fetchpriority="high">
+        <img src="images/portrait.webp" width="1145" height="1374" alt="Umang Kothari" fetchpriority="high">
       </div>
     </div>
   </section>
@@ -98,24 +101,23 @@
           <div class="inner about-v2">
             <header class="about-v2__intro">
               <h2>About me</h2>
-              <p class="about-v2__lead">I’m a Senior Data Scientist at Baker Hughes. I use Python to study industrial sensor readings over time and build models that flag unusual patterns.</p>
-              <p class="about-v2__lead">I came to machine learning through 10+ years in software engineering. I started out building web applications, then led development teams and helped bring enterprise software into production.</p>
-              <p class="about-v2__lead">That experience shapes how I approach a model. I consider how it will fit into the application and how its predictions will reach the people using it.</p>
+              <p class="about-v2__lead">I moved into applied machine learning after building web applications and leading software teams.</p>
+              <p class="about-v2__lead">Delivery experience shapes how I develop models. I consider how a detection will reach the people monitoring the equipment.</p>
             </header>
             <section class="about-v2__story" aria-labelledby="career-progression-title">
               <h3 id="career-progression-title">Career progression</h3>
               <div class="about-v2__timeline" role="list">
                 <div class="about-v2__timeline-item" role="listitem">
                   <span class="about-v2__timeline-label">Full-stack development</span>
-                  <p>I built interfaces and the services behind them, connecting applications to APIs and databases.</p>
+                  <p>I built web interfaces and connected them to APIs and databases.</p>
                 </div>
                 <div class="about-v2__timeline-item" role="listitem">
                   <span class="about-v2__timeline-label">Technical leadership</span>
-                  <p>I combined hands-on development with managing projects and coordinating delivery.</p>
+                  <p>I led delivery while continuing to develop frontend and backend software.</p>
                 </div>
                 <div class="about-v2__timeline-item" role="listitem">
                   <span class="about-v2__timeline-label">Applied machine learning</span>
-                  <p>I now work on anomaly detection, from experimenting with neural networks to integrating models into production.</p>
+                  <p>I analyze sensor time series and help integrate anomaly detection into applications.</p>
                 </div>
               </div>
             </section>
@@ -133,19 +135,19 @@
                 <h3 id="skills-ai-title">AI &amp; Machine Learning</h3>
                 <ul class="skills-v2__list">
                   <li>Python</li>
+                  <li>Anomaly detection</li>
                   <li>Machine learning</li>
                   <li>Deep learning</li>
                   <li>Unsupervised learning</li>
                   <li>Autoencoders</li>
                   <li>Convolutional neural networks (CNNs)</li>
-                  <li>Anomaly detection</li>
                 </ul>
               </section>
               <section class="skills-v2__group" aria-labelledby="skills-analysis-title">
                 <h3 id="skills-analysis-title">Data Science &amp; Analysis</h3>
                 <ul class="skills-v2__list">
-                  <li>Sensor data</li>
                   <li>Time-series analysis</li>
+                  <li>Sensor data</li>
                   <li>Exploratory data analysis</li>
                   <li>Model development</li>
                   <li>Model evaluation</li>
@@ -178,8 +180,6 @@
                 <ul class="skills-v2__list">
                   <li>Docker</li>
                   <li>CI/CD</li>
-                  <li>Helm</li>
-                  <li>Argo CD</li>
                   <li>Model deployment</li>
                   <li>Production integration</li>
                 </ul>
@@ -213,11 +213,11 @@
                   </div>
                   <h3>Senior Data Scientist</h3>
                   <p class="experience-v2__company">Baker Hughes</p>
-                  <p class="experience-v2__summary">I develop anomaly detection models for industrial sensor data.</p>
+                  <p class="experience-v2__summary">I develop models that flag unusual patterns in industrial sensor readings.</p>
                   <ul class="experience-v2__responsibilities">
                     <li>Analyze sensor time series in Python to identify patterns in normal operation.</li>
-                    <li>Experiment with unsupervised learning, autoencoders and convolutional neural networks.</li>
-                    <li>Work with the team to integrate models into production applications and connect detections to alerts.</li>
+                    <li>Evaluate models and experiment with unsupervised learning, autoencoders and convolutional neural networks.</li>
+                    <li>Help the team integrate models into production applications and connect detections to alerts.</li>
                   </ul>
                 </div>
               </li>
@@ -228,10 +228,10 @@
                   </div>
                   <h3>Senior Software Engineer</h3>
                   <p class="experience-v2__company">Baker Hughes</p>
-                  <p class="experience-v2__summary">I worked on CarbonEdge from the start of product development as part of the engineering team.</p>
+                  <p class="experience-v2__summary">I contributed to full-stack development on the CarbonEdge engineering team.</p>
                   <ul class="experience-v2__responsibilities">
-                    <li>Built user interfaces in Angular and TypeScript.</li>
-                    <li>Developed Node.js services and REST APIs backed by PostgreSQL.</li>
+                    <li>Built Angular interfaces in TypeScript and developed Node.js services.</li>
+                    <li>Developed REST APIs backed by PostgreSQL.</li>
                     <li>Helped deliver releases using Docker and CI/CD pipelines.</li>
                   </ul>
                   <p><a class="button" href="carbonedge-case-study.html">Read the CarbonEdge case study</a></p>
@@ -244,7 +244,10 @@
                   </div>
                   <h3>Senior Technical Analyst</h3>
                   <p class="experience-v2__company">Priya Softweb Solutions Pvt Ltd</p>
-                  <p class="experience-v2__summary">I focused on technical analysis after several years in full-stack development and project management.</p>
+                  <ul class="experience-v2__responsibilities">
+                    <li>Developed software and led the project team.</li>
+                    <li>Handled client communication throughout delivery.</li>
+                  </ul>
                 </div>
               </li>
               <li class="experience-v2__item">
@@ -252,9 +255,9 @@
                   <div class="experience-v2__meta">
                     <span class="experience-v2__dates">June 2020 – April 2021</span>
                   </div>
-                  <h3>Project Manager / Senior Full Stack Developer</h3>
+                  <h3>Senior Full Stack Developer &amp; Team Lead</h3>
                   <p class="experience-v2__company">OneClick IT Consultancy</p>
-                  <p class="experience-v2__summary">I returned to OneClick to manage technical delivery while continuing to develop applications.</p>
+                  <p class="experience-v2__summary">I returned to OneClick to lead software delivery while continuing to develop applications.</p>
                   <ul class="experience-v2__responsibilities">
                     <li>Managed a team of 10–12 people responsible for software delivery.</li>
                     <li>Contributed to both frontend and backend development.</li>
@@ -266,9 +269,9 @@
                   <div class="experience-v2__meta">
                     <span class="experience-v2__dates">February 2019 – June 2020</span>
                   </div>
-                  <h3>Project Manager / Senior Full Stack Developer</h3>
+                  <h3>Senior Full Stack Developer &amp; Team Lead</h3>
                   <p class="experience-v2__company">Vivideas Solutions Pvt Ltd</p>
-                  <p class="experience-v2__summary">I combined project management with hands-on development across the application stack.</p>
+                  <p class="experience-v2__summary">I led the team alongside hands-on frontend and backend development.</p>
                 </div>
               </li>
               <li class="experience-v2__item">
@@ -372,7 +375,7 @@
                 <article class="record">
                   <svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 18C1 8 10 6 21 3c0 12-4 20-16 15zM2 22l13-12"/></svg>
                   <h4>PantryLoop</h4>
-                  <p>An AI-powered food rescue concept connecting surplus food donors with NGOs and delivery partners.</p>
+                  <p>A food rescue concept connecting surplus food donors with NGOs and delivery partners.</p>
                 </article>
                 <article class="record">
                   <svg class="symbol" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h4"/></svg>

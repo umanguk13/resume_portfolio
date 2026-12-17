@@ -3,17 +3,17 @@
 ## AI & Machine Learning
 
 - Python
+- Anomaly detection
 - Machine learning
 - Deep learning
 - Unsupervised learning
 - Autoencoders
 - Convolutional neural networks (CNNs)
-- Anomaly detection
 
 ## Data Science & Analysis
 
-- Sensor data
 - Time-series analysis
+- Sensor data
 - Exploratory data analysis
 - Model development
 - Model evaluation
@@ -40,8 +40,6 @@
 
 - Docker
 - CI/CD
-- Helm
-- Argo CD
 - Model deployment
 - Production integration
 
