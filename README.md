@@ -2,9 +2,9 @@
 
 [Visit the portfolio](https://umanguk13.github.io/)
 
-My portfolio covers my work in software engineering and applied machine learning, from building full-stack applications to detecting anomalies in industrial sensor data.
+I develop anomaly detection models for industrial sensor time series and bring 10+ years in software engineering, including full-stack delivery and team leadership.
 
-The site includes About, Skills, Experience, Projects, Education, Awards and Contact. The V3 release is intended to include a downloadable PDF résumé on the homepage.
+The primary navigation includes Home, About, Skills, Experience, Projects, Education, Awards and Contact. The homepage links to a downloadable PDF résumé.
 
 ## Projects
 
@@ -20,11 +20,11 @@ The site uses static HTML, CSS and JavaScript for GitHub Pages. No build step is
 - `index.html` and `carbonedge-case-study.html` contain the portfolio and case study.
 - `blog.html` and `blog-details.html` support older links. `404.html` helps visitors return to the portfolio.
 - `css/portfolio.css` and `js/navigation.js` handle layout and navigation.
-- `images/` contains the portrait and share card. The site icons and `sitemap.xml` sit at the project root. The V3 résumé belongs in `assets/resume/`.
+- `images/` contains the portrait and share card. The site icons and `sitemap.xml` sit at the project root. The downloadable résumé is in `assets/resume/`.
 
 ## Local preview
 
-Use a separate, reviewed preview directory containing only a `resume_portfolio/` folder with the approved site files. Check the file list against the release allowlist and exclude symlinks. Never serve the repository or its parent directory.
+Use a separate, reviewed preview directory with the approved site files at its root, alongside `index.html`. Check the file list against the release allowlist and exclude symlinks. Never serve the repository or its parent directory.
 
 From that isolated preview directory, run the following command with Python 3.
 
@@ -32,7 +32,7 @@ From that isolated preview directory, run the following command with Python 3.
 python3 -m http.server 8000 --bind 127.0.0.1 --directory .
 ```
 
-Open `http://127.0.0.1:8000/resume_portfolio/` and press Ctrl+C to stop the server.
+Open `http://127.0.0.1:8000/` and press Ctrl+C to stop the server.
 
 ## Maintaining project content
 

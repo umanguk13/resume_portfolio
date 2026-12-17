@@ -8,25 +8,23 @@ Senior Data Scientist & AI/ML Engineer
 
 ## About me
 
-I’m a Senior Data Scientist at Baker Hughes. I use Python to study industrial sensor readings over time and build models that flag unusual patterns.
+I moved into applied machine learning after building web applications and leading software teams.
 
-I came to machine learning through 10+ years in software engineering. I started out building web applications, then led development teams and helped bring enterprise software into production.
-
-That experience shapes how I approach a model. I consider how it will fit into the application and how its predictions will reach the people using it.
+Delivery experience shapes how I develop models. I consider how a detection will reach the people monitoring the equipment.
 
 ## Career progression
 
 ### Full-stack development
 
-I built interfaces and the services behind them, connecting applications to APIs and databases.
+I built web interfaces and connected them to APIs and databases.
 
 ### Technical leadership
 
-I combined hands-on development with managing projects and coordinating delivery.
+I led delivery while continuing to develop frontend and backend software.
 
 ### Applied machine learning
 
-I now work on anomaly detection, from experimenting with neural networks to integrating models into production.
+I analyze sensor time series and help integrate anomaly detection into applications.
 
 ## Social Links
 
@@ -36,4 +34,4 @@ GitHub: https://github.com/umanguk13
 
 ## Resume publication
 
-Keep the download link absent until a public version is approved.
+The homepage links to the approved PDF résumé.

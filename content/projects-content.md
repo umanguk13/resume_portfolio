@@ -282,7 +282,7 @@ A progressive web app for physiotherapists and patients to manage routines.
 
 ### PantryLoop
 
-An AI-powered food rescue concept connecting surplus food donors with NGOs and delivery partners.
+A food rescue concept connecting surplus food donors with NGOs and delivery partners.
 
 ### Liforyn AI
 
